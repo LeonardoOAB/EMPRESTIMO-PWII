@@ -1,8 +1,13 @@
+using AppLoginCore.Repository;
+using AppLoginCore.Repository.Contract;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 
+builder.Services.AddScoped<IClienteRepository, ClienteRepository>();
+builder.Services.AddScoped<IColaboradorRepository, Colaboradorrepository>();
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
