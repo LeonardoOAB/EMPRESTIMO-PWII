@@ -96,3 +96,17 @@ C:\Users\3MTEC\Desktop\EmprestimoCarrinho\AppLoginCore\AppLoginCore\obj\Debug\ne
 C:\Users\3MTEC\Desktop\EmprestimoCarrinho\AppLoginCore\AppLoginCore\obj\Debug\net10.0\AppLoginCore.pdb
 C:\Users\3MTEC\Desktop\EmprestimoCarrinho\AppLoginCore\AppLoginCore\obj\Debug\net10.0\AppLoginCore.genruntimeconfig.cache
 C:\Users\3MTEC\Desktop\EmprestimoCarrinho\AppLoginCore\AppLoginCore\obj\Debug\net10.0\ref\AppLoginCore.dll
+C:\Users\3MTEC\Desktop\teste\AppLoginCore\AppLoginCore\obj\Debug\net10.0\AppLoginCore.csproj.AssemblyReference.cache
+C:\Users\3MTEC\Desktop\teste\AppLoginCore\AppLoginCore\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\3MTEC\Desktop\teste\AppLoginCore\AppLoginCore\obj\Debug\net10.0\AppLoginCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\3MTEC\Desktop\teste\AppLoginCore\AppLoginCore\obj\Debug\net10.0\AppLoginCore.AssemblyInfoInputs.cache
+C:\Users\3MTEC\Desktop\teste\AppLoginCore\AppLoginCore\obj\Debug\net10.0\AppLoginCore.AssemblyInfo.cs
+C:\Users\3MTEC\Desktop\teste\AppLoginCore\AppLoginCore\obj\Debug\net10.0\AppLoginCore.csproj.CoreCompileInputs.cache
+C:\Users\3MTEC\Desktop\teste\AppLoginCore\AppLoginCore\obj\Debug\net10.0\AppLoginCore.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\3MTEC\Desktop\teste\AppLoginCore\AppLoginCore\obj\Debug\net10.0\AppLoginCore.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\3MTEC\Desktop\teste\AppLoginCore\AppLoginCore\obj\Debug\net10.0\AppLoginCore.RazorAssemblyInfo.cache
+C:\Users\3MTEC\Desktop\teste\AppLoginCore\AppLoginCore\obj\Debug\net10.0\AppLoginCore.RazorAssemblyInfo.cs
+C:\Users\3MTEC\Desktop\teste\AppLoginCore\AppLoginCore\obj\Debug\net10.0\AppLoginCore.sourcelink.json
+C:\Users\3MTEC\Desktop\teste\AppLoginCore\AppLoginCore\obj\Debug\net10.0\AppLoginCore.dll
+C:\Users\3MTEC\Desktop\teste\AppLoginCore\AppLoginCore\obj\Debug\net10.0\refint\AppLoginCore.dll
+C:\Users\3MTEC\Desktop\teste\AppLoginCore\AppLoginCore\obj\Debug\net10.0\AppLoginCore.pdb
